@@ -1,6 +1,6 @@
 public class assignment {
     public static void main(String[] args) {
-        int[] sequence = fibonacci(10);
+        int[] sequence = fibonacci(100);
 
         for (int number : sequence) {
             System.out.print(number + " ");
